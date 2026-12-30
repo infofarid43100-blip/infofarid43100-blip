@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Farid
 
-<!--
-**infofarid43100-blip/infofarid43100-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build simple desktop tools with Python that save people time on everyday tasks.
 
-Here are some ideas to get you started:
+## My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [PDF Manager](https://github.com/infofarid43100-blip/pdf-manager): merge and split PDF files in a clean Windows app
+- [Batch File Renamer](https://github.com/infofarid43100-blip/batch-file-renamer): rename dozens of files at once with automatic numbering
+
+## Skills
+
+- Python
+- Tkinter desktop apps
+- Automation tools for Windows
